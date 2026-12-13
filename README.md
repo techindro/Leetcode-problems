@@ -29,6 +29,7 @@
 | [0022-generate-parentheses](https://github.com/techindro/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/techindro/Leetcode-problems/tree/master/0032-longest-valid-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/techindro/Leetcode-problems/tree/master/0301-remove-invalid-parentheses) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/techindro/Leetcode-problems/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/techindro/Leetcode-problems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/techindro/Leetcode-problems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/techindro/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -162,6 +163,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/techindro/Leetcode-problems/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/techindro/Leetcode-problems/tree/master/0032-longest-valid-parentheses) |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/techindro/Leetcode-problems/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/techindro/Leetcode-problems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/techindro/Leetcode-problems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/techindro/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -270,6 +272,7 @@
 ## Tree
 |  |
 | ------- |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/techindro/Leetcode-problems/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/techindro/Leetcode-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Two Pointers
 |  |
@@ -345,4 +348,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/techindro/Leetcode-problems/tree/master/0319-bulb-switcher) |
+## Binary Tree
+|  |
+| ------- |
+| [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/techindro/Leetcode-problems/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 <!---LeetCode Topics End-->
