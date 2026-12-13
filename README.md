@@ -3,6 +3,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/techindro/Leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0464-can-i-win](https://github.com/techindro/Leetcode-problems/tree/master/0464-can-i-win) |
 | [1201-ugly-number-iii](https://github.com/techindro/Leetcode-problems/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/techindro/Leetcode-problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -340,4 +341,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/techindro/Leetcode-problems/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/techindro/Leetcode-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
