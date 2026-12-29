@@ -90,6 +90,7 @@
 | [3513-number-of-unique-xor-triplets-i](https://github.com/techindro/Leetcode-problems/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3524-find-x-value-of-array-i](https://github.com/techindro/Leetcode-problems/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/techindro/Leetcode-problems/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/techindro/Leetcode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/techindro/Leetcode-problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/techindro/Leetcode-problems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3693-climbing-stairs-ii](https://github.com/techindro/Leetcode-problems/tree/master/3693-climbing-stairs-ii) |
@@ -116,6 +117,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/techindro/Leetcode-problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/techindro/Leetcode-problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/techindro/Leetcode-problems/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/techindro/Leetcode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3693-climbing-stairs-ii](https://github.com/techindro/Leetcode-problems/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/techindro/Leetcode-problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/techindro/Leetcode-problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -268,6 +270,7 @@
 | [0464-can-i-win](https://github.com/techindro/Leetcode-problems/tree/master/0464-can-i-win) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/techindro/Leetcode-problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/techindro/Leetcode-problems/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/techindro/Leetcode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/techindro/Leetcode-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -327,6 +330,7 @@
 |  |
 | ------- |
 | [0464-can-i-win](https://github.com/techindro/Leetcode-problems/tree/master/0464-can-i-win) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/techindro/Leetcode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Number Theory
 |  |
 | ------- |
@@ -384,4 +388,12 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/techindro/Leetcode-problems/tree/master/2104-sum-of-subarray-ranges) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/techindro/Leetcode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/techindro/Leetcode-problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
